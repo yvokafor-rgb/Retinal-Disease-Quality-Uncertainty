@@ -23,10 +23,9 @@ Retinal fundus photographs can be challenging to interpret automatically when im
 
 ## Conceptual system architecture
 
-## Conceptual system architecture
 
 <p align="center">
-  <img src="images/system_architecture.png" 
+  <img src="images/Retinal Imaging Analysis Pipeline.png" 
        alt="Conceptual System Architecture" 
        width="850">
 </p>
