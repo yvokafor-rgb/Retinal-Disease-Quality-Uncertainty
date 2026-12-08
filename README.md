@@ -23,32 +23,19 @@ Retinal fundus photographs can be challenging to interpret automatically when im
 
 ## Conceptual system architecture
 
-```text
-Retinal fundus images (RFMiD / EyeQ)
-                |
-                v
-      Preprocessing pipeline
-  (crop, resize, normalize)
-                |
-         +------+------+
-         |             |
-         v             v
-  Disease model    Quality assessment
-         |             |
-         +------+------+
-                |
-                v
-  Uncertainty & calibration analysis
-                |
-                v
-     Robustness evaluation
-     Risk–coverage analysis
-                |
-                v
-  Research-oriented decision support
-```
+## Conceptual system architecture
 
-This diagram describes the research workflow; see the implementation and experiment files for the exact components executed.
+<p align="center">
+  <img src="images/system_architecture.png" 
+       alt="Conceptual System Architecture" 
+       width="850">
+</p>
+
+<p align="center">
+  <em>Figure 1. Conceptual architecture of the retinal disease classification, image quality assessment, and uncertainty estimation pipeline.</em>
+</p>
+
+
 
 ## Project components
 
